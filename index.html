@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>16 de Agosto ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<audio id="music" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div id="background">
+    <div class="sun"></div>
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+    <div id="stars"></div>
+</div>
+
+<div id="hearts"></div>
+
+<div class="container">
+
+    <h1 class="title">Nuestro momento ❤️</h1>
+
+    <p class="subtitle">Cada segundo nos acerca un poquito más...</p>
+
+    <div id="countdown">
+        <div class="time">
+            <span id="days">0</span>
+            <small>Días</small>
+        </div>
+        <div class="time">
+            <span id="hours">0</span>
+            <small>Horas</small>
+        </div>
+        <div class="time">
+            <span id="minutes">0</span>
+            <small>Minutos</small>
+        </div>
+        <div class="time">
+            <span id="seconds">0</span>
+            <small>Segundos</small>
+        </div>
+    </div>
+
+    <div id="envelope">
+        <div class="seal">❤️</div>
+        <div class="flap"></div>
+        <div class="front"></div>
+
+        <div class="paper">
+            <h2>💌</h2>
+            <div id="letterText"></div>
+
+            <div class="photo">
+                <img src="foto.jpg" alt="Nuestra foto">
+            </div>
+
+            <div class="finalMessage">
+                ❤️ Revisa la última página del cuaderno de dibujos ❤️
+            </div>
+        </div>
+    </div>
+
+    <p id="lockedText">
+        Esta carta permanecerá cerrada hasta el
+        <strong>16 de agosto a las 13:00</strong>
+    </p>
+
+    <!-- BOTÓN DEL QUIZ -->
+    <button id="quizBtn">¿Quieres desbloquearla antes? 🗝️</button>
+
+</div>
+
+<!-- MODAL DEL QUIZ -->
+<div id="quizModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" id="closeQuiz">&times;</span>
+        <h2 id="quizTitle">Desafío del Amor 💖</h2>
+        <p id="quizStep">Pregunta 1 de 5</p>
+        
+     <div id="quizBody">
+    <p id="questionText">Cargando pregunta...</p>
+    <div class="input-container">
+        <input type="text" id="answerInput" placeholder="Escribe tu respuesta..." autocomplete="off">
+        <button id="submitAnswerBtn">Responder 💖</button>
+    </div>
+</div>
+        
+        <p id="quizError"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
